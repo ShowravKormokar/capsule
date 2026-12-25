@@ -149,7 +149,7 @@ const StickyCols = () => {
                                 <h3 className="border-1 px-3 py-1 rounded-full text-[#524e4b]">3</h3> */}
                             </div>
                             <p className={`text-[12px] font-medium  ${!reveal ? "mr-0" : "mr-6"}`}> Get closer to the desert nature than ever before
-                                <br />
+                                <br />s
                                 and admire this unique, breathtaking landscape.
                             </p>
                         </div>
